@@ -22,7 +22,6 @@ class Guest(models.Model):
     email = models.EmailField(unique=True)
     invited_on = models.DateTimeField(auto_now_add=True)
     rsvp_confirmed = models.BooleanField(default=False)
-    number_of_guests = models.PositiveIntegerField(default=1)
     rsvp_message = models.TextField(blank=True, null=True)
 
     def __str__(self):
